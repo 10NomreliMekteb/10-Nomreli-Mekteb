@@ -15,6 +15,11 @@ BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
 
 app = Flask(__name__)
+CORS(app, resources={
+    r"/api/*": {
+        "origins": "https://10nomrelimekteb.github.io"
+    }
+})
 app.config["JSON_AS_ASCII"] = False
 app.config["MAX_CONTENT_LENGTH"] = 64 * 1024
 
