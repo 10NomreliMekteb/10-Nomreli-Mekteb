@@ -108,7 +108,7 @@
     const typingRow = addMessage('assistant', '', true);
 
     try {
-      const response = await fetch('/api/chat', {
+      const response = await fetch('https://one0-nomreli-mekteb.onrender.com/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ message: clean, history })
