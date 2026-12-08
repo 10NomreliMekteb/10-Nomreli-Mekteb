@@ -1,0 +1,36 @@
+{
+  "description": "Məktəbə aid fotoşəkillərin orijinal yayım ünvanları",
+  "sources": [
+    {
+      "publisher": "Gencexeber.az",
+      "article": "Gəncədə 10 saylı tam orta məktəbin yeni tədris binası təhvil verildi",
+      "url": "https://gencexeber.az/butun-xeberler/g-nc-d-10-sayl-tam-orta-m-kt-bin-yeni-t-dris-binas-t-hvil-verildi",
+      "image": "https://gencexeber.az/storage/photos/2022/01/whatsapp-image-2022-01-21-at-12.09.46.jpeg"
+    },
+    {
+      "publisher": "Azərbaycan müəllimi",
+      "article": "Təhsil İnstitutu Gəncədə Azərbaycan dili və ibtidai sinif müəllimləri ilə görüş keçirib",
+      "date": "12.05.2026",
+      "url": "https://www.muallim.edu.az/tehsil-institutu-gencede-azerbaycan-dili-ve-ibtidai-sinif-muellimleri-ile-gorus-kecirib",
+      "images": [
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d3040b74b.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d30de64b9.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d315a7500.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d31e00c0e.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d324781da.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d32ada791.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d331f0645.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d338412f0.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d33ed3dde.jpg",
+        "https://muallim.edu.az/uploads/images/202605/image_870x_6a02d3461ff71.jpg"
+      ]
+    },
+    {
+      "publisher": "Gəncə Şəhər İcra Hakimiyyəti",
+      "article": "Niyazi Bayramov M.Hadi adına 10 nömrəli tam orta məktəbdə vətəndaşlarla görüşüb",
+      "date": "17.04.2025",
+      "url": "https://ganja-ih.gov.az/az/news/niyazi-bayramov-mhadi-adina-10-nomreli-tam-orta-mektebde-vetendaslarla-gorusub.html",
+      "image": "https://ganja-ih.gov.az/storage/img/news/ddb77e7d730cc17d704d0dc53305c442.jpeg"
+    }
+  ]
+}

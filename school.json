@@ -1,0 +1,34 @@
+{
+  "name": "Məhəmməd Hadi adına 10 nömrəli tam orta məktəb",
+  "city": "Gəncə, Azərbaycan",
+  "address": "N. Nərimanov prospekti 126, Gəncə, Azərbaycan",
+  "director_historical_note": "17.05.2024 tarixli rəsmi regional təhsil xəbəri Arzu Əliyevanın həmin tarixdə məktəbin direktoru olduğunu bildirir. Bu qeyd 2024-cü ilin tarixi məlumatıdır.",
+  "deputies": ["Günel", "Ülviyyə"],
+  "building": {
+    "floors": 3,
+    "student_capacity": 760,
+    "classrooms": 31,
+    "computer_rooms": 2,
+    "laboratories": 6,
+    "cafeteria_seats": 160,
+    "assembly_hall_seats": 180,
+    "technical_rooms": 4,
+    "workshops": 2,
+    "sports_halls": 2,
+    "sanitary_units": 24,
+    "library": true,
+    "reading_room": true
+  },
+  "programs": ["STEAM", "rəqəmsal təhsil", "inklüziv təhsil", "sahibkarlıq"],
+  "notes": [
+    "Müəllimlərin ümumi sayı barədə dəqiq rəqəm yoxdur.",
+    "Şagird sinifləri üzrə məlumatlar yalnız ayrıca qeyd edilən siniflərə aiddir."
+  ],
+  "official_sources": [
+    "https://ganja.edu.gov.az/az/page/4753/75495",
+    "https://edu.gov.az/az/news-and-updates/17578-1",
+    "https://ganja.edu.gov.az/az/page/5003",
+    "https://www.muallim.edu.az/tehsil-institutu-gencede-azerbaycan-dili-ve-ibtidai-sinif-muellimleri-ile-gorus-kecirib",
+    "https://ganja-ih.gov.az/az/news/niyazi-bayramov-mhadi-adina-10-nomreli-tam-orta-mektebde-vetendaslarla-gorusub.html"
+  ]
+}
